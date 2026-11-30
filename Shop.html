@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Store/Shop</title>
+    <link rel="stylesheet" href="Shop.css">
+    <link rel="stylesheet" href="header,footer.css">
+</head>
+<body>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- HEADER/NAIGIMI -->
+    <header class="logo">
+        <img src="foto/Mobile Store logo.png" alt="">
+        <h2>Mobile Store</h2>
+    </header>
+
+    <nav class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="Shop.html">Shop</a>
+        <a href="AboutUs.html">About us</a>
+        <a href="Login.html">Log in</a>
+        <a href="Register.html">Register</a>
+    </nav>
+
+    <div class="cart-button">
+        <img src="foto/shopping-cart.png" alt="">
+    </div>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- TITULLI I FAQES -->
+     <section class="titulliFaqes">
+        <h1>Dyqani Mobile Store</h1>
+        <p>Zbuloni paisjet me te reja teknologjike</p>
+     </section>
+
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+     <!-- PRODUKTET -->
+      <main class="shop-main">
+            <!-- FILTRIMI -->
+             <section class="shop-kontrolli">
+                <input type="text" id="kerkoProduktin" placeholder="Kerko produktin...">
+
+                <div class="shop-kategorite">
+                    <button class="filtri aktiv" data-kategoria="te-gjitha">
+                        Te gjitha
+                    </button>
+
+                    <button class="filtri" data-kategoria="telefona">
+                        Telefona
+                    </button>
+
+                    <button class="filtri" data-kategoria="llaptop">
+                        Llaptop
+                    </button>
+
+                    <button class="filtri" data-kategoria="gaming">
+                        PC & Gaming
+                    </button>
+
+                    <button class="filtri" data-kategoria="degjuese">
+                        Degjuese
+                    </button>
+
+                    <button class="filtri" data-kategoria="ora">
+                        Ora inteligjente
+                    </button>
+
+                    <button class="filtri" data-kategoria="tablet">
+                        Tablet
+                    </button>
+
+                    <button class="filtri" data-kategoria="aksesore">
+                        Aksesore
+                    </button>
+                </div>
+             </section>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- LISTA E PRODUKTEVE -->
+     <section class="shop-produktet">
+        <!-- PRODUKTI 1 -->
+         <div class="shop-produkti" data-kategoria="telefona">
+            <div class="shop-foto">
+                <span class="shop-badge">Me i shituri</span>
+                <img src="foto/iphone 16 pro max.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Apple / Telefona</p>
+                <h3>Iphone 16 Pro Max</h3>
+                <p>256 GB, Cipi A18 Pro, 6.9"</p>
+
+                <div class="shop-cmimi">
+                    <b>1,399$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+
+         <!-- PRODUKTI 2 -->
+         <div class="shop-produkti" data-kategoria="llaptop">
+            <div class="shop-foto">
+                <span class="shop-badge">Pro</span>
+                <img src="foto/MacBook Pro 16 M4 Max.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Apple / Llaptop</p>
+                <h3>MacBook Pro 16 M4 Max</h3>
+                <p>36 GB RAM, 1TB SSD, Space Black</p>
+
+                <div class="shop-cmimi">
+                    <b>2,499$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+
+         <!-- PRODUKTI 3 -->
+         <div class="shop-produkti" data-kategoria="ora">
+            <div class="shop-foto">
+                <span class="shop-badge">Sport</span>
+                <img src="foto/Apple Watch Ultra 2.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Apple / Ore inteligjente</p>
+                <h3>Apple Watch Ultra 2</h3>
+                <p>49mm Titanium, GPS + Cellular</p>
+
+                <div class="shop-cmimi">
+                    <b>849$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+
+         <!-- PRODUKTI 4 -->
+         <div class="shop-produkti" data-kategoria="degjuese">
+            <div class="shop-foto">
+                <span class="shop-badge">Wireless</span>
+                <img src="foto/AirPods Pro.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Apple / Degjuese</p>
+                <h3>AirPods Pro</h3>
+                <p>Wireless, Noise Cancellation</p>
+
+                <div class="shop-cmimi">
+                    <b>249$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+
+         <!-- PRODUKTI 5 -->
+         <div class="shop-produkti" data-kategoria="gaming">
+            <div class="shop-foto">
+                <span class="shop-badge">Gaming</span>
+                <img src="foto/Gaming PC.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Gaming / PC</p>
+                <h3>Gaming PC</h3>
+                <p>Performance e larte per gaming</p>
+
+                <div class="shop-cmimi">
+                    <b>1,799$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+
+         <!-- PRODUKTI 6 -->
+         <div class="shop-produkti" data-kategoria="tablet">
+            <div class="shop-foto">
+                <span class="shop-badge">Tablet</span>
+                <img src="foto/iPad1.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Apple / Tablet</p>
+                <h3>Apple iPad</h3>
+                <p>Ekran Retina, Wi-Fi</p>
+
+                <div class="shop-cmimi">
+                    <b>599$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+
+         <!-- PRODUKTI 7 -->
+         <div class="shop-produkti" data-kategoria="aksesore">
+            <div class="shop-foto">
+                <span class="shop-badge">Aksesore</span>
+                <img src="foto/Keyboard1.png" alt="">
+            </div>
+
+            <div class="shop-info">
+                <p class="shop-lloji">Aksesore / Tastiere</p>
+                <h3>Tastiere</h3>
+                <p>Tastiere per gaming</p>
+
+                <div class="shop-cmimi">
+                    <b>89$</b>
+                    <a href="Login.html">Bli tani</a>
+                </div>
+            </div>
+         </div>
+     </section>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- MESAZHI KUR NUK KA PRODUKTE -->
+        <p class="shop-mesazhi" id="mesazhiShop">
+            Nuk u gjet asnje produkt.
+        </p>
+      </main>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- FOOTER -->
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <a href="Home.html" class="footer-logo">
+                    <img src="foto/Mobile Store logo.png" alt="">
+                    <h2>Mobile Store</h2>
+                </a>
+
+                <p>Dyqani juaj i besuar per cdo paisje teknologjike si: telefona, Llaptop, Ore inteligjente, Degjuese, dhe paisje te tjera.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Navigim i shpejte</h3>         
+                <a href="Home.html">Home</a>
+                <a href="Shop.html">Shop</a>
+                <a href="AboutUs.html">About Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Llogaria ime</h3>
+                <a href="Login.html">Log in</a>
+                <a href="Register.html">Register</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Mobile Store. Te gjitha te drejtat e rezervuara.
+        </div>
+     </footer>
+</body>
+</html>
