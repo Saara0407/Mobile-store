@@ -1,0 +1,283 @@
+/* TITULLI I FAQES */
+.titulliFaqes{
+    background: linear-gradient(120deg, #102b50, #1766a5, #b52b3a);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.titulliFaqes h1{
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.titulliFaqes p{
+    font-size: 17px;
+    color: #e5eaf2;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* PJESA KRYESORE E SHOP-IT */
+.shop-main{
+    padding: 55px 60px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* KERKIMI DHE FILTRIMI */
+.shop-kontrolli{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+#kerkoProduktin{
+    width: 450px;
+    padding: 15px 20px;
+    border: 1px solid #d5dce5;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;                                /* ----------- */
+    transition: 0.3s;
+}
+
+#kerkoProduktin:focus{
+    border-color: #1766a5;
+    box-shadow: 0 0 8px rgba(23, 102, 165, 0.2);
+}
+
+.shop-kategorite{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;                              /* ----------- */
+    gap: 12px;
+}
+
+.filtri{
+    padding: 11px 20px;
+    border: 1px solid #d5dce5;
+    border-radius: 25px;
+    background-color: white;
+    color: #24364b;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtri:hover{
+    background-color: #1766a5;
+    color: white;
+    border-color: #1766a5;
+    transform: translateY(-2px);
+}
+
+.filtri.aktiv{
+    background-color: #1766a5;
+    color: white;
+    border-color: #1766a5;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* LISTA E PRODUKTEVE */
+.shop-produktet{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.shop-produkti{
+    background-color: white;
+    border: 1px solid #e5e9ef;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.shop-produkti:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* --------------------------------------------------------------------------------- */
+/* FOTOGRAFITE E PRODUKTEVE */
+.shop-foto{
+    height: 240px;
+    background-color: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;                            /*----------*/
+    padding: 15px;
+}
+
+.shop-foto img{
+    max-width: 210px;
+    max-height: 210px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.shop-produkti:hover .shop-foto img{
+    transform: scale(1.05);                       /*------------*/
+}
+
+/* --------------------------------------------------------------------------------- */
+/* ETIKETAT E PRODUKTEVE */
+.shop-badge{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #c83243;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* INFORMACIONET E PRODUKTEVE */
+.shop-info{
+    padding: 20px;
+}
+
+.shop-lloji{
+    columns: #1766a5;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.shop-info h3{
+    font-size: 18px;
+    color: #172b46;
+    margin-bottom: 10px;
+}
+
+.shop-info > p:not(.shop-lloji){          /*---------*/
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* CMIMI DHE BUTONI */
+.shop-cmimi{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #e5e9ef;
+    padding-top: 15px;
+}
+
+.shop-cmimi b{
+    color: #172b46;
+    font-size: 19px;
+}
+
+.shop-cmimi a{
+    text-decoration: none;
+    background-color: #1766a5;
+    color: white;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.shop-cmimi a:hover{
+    background-color: #c83243;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* MESAZHI KUR NUK KA PRODUKTE */
+.shop-mesazhi{
+    display: none;
+    text-align: center;
+    color: #178096;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 60px 20px;
+    margin: 0 auto;
+}
+
+/* --------------------------------------------------------------------------------- */
+/* RESPONSIVE */
+@media(max-width: 1000px){
+    .shop-main{
+        padding: 45px 35px;
+    }
+
+    .shop-produktet{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px){
+    .titulliFaqes{
+        padding: 45px 15px;
+    }
+
+    .titulliFaqes h1{
+        font-size: 27px;
+    }
+
+    .titulliFaqes p{
+        font-size: 14px;
+    }
+
+    .shop-main{
+        padding: 35px 15px;
+    }
+
+    #kerkoProduktin{
+        width: 290px;
+        font-size: 14px;
+    }
+
+    .shop-kategorite{
+        gap: 8px;
+    }
+
+    .filtri{
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .shop-produktet{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .shop-foto{
+        height: 230px;
+    }
+
+    .shop-info{
+        padding: 18px;
+    }
+
+    .shop-mesazhi{
+        font-size: 17px;
+        padding: 45px 10px;
+    }
+}
+
+@media(max-width: 400px){
+    #kerkoProduktin{
+        width: 260px;
+    }
+
+    .shop-cmimi b{
+        font-size: 16px;
+    }
+
+    .shop-cmimi a{
+        padding: 8px 11px;
+    }
+}
