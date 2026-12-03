@@ -1,0 +1,42 @@
+.regjister-faqe{
+    display: flex;
+    background-color: #f3f5f9;
+    padding: 40px 16px;
+    justify-content: center;
+    align-items: center;
+}
+.karta-regjister{
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    padding: 24px;
+    box-sizing: border-box;
+}
+.fusha{
+    margin-bottom: 16px;
+}
+.fusha label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.forma-regjister{
+    padding: 32px 28px 36px 28px;
+}
+.fusha{
+    margin-bottom: 18px;
+}
+.fusha input,
+.fusha select{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #172033;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
