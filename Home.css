@@ -2,18 +2,19 @@
 .sectionSlider{
     position: relative;
     min-height: 480px;
-    background: linear-gradient(120deg, #101a32, #263f69);
-    overflow: hidden;   /* perdoret kur nje pjese e permbajtjes del jashte hapesires se elementit dhe ne deshirojme me fshehe ate pjese qe del jashte. */
+    overflow: hidden;
     display: flex;
     align-items: center;
 }
 
 .slide, .slide-active{
     width: 100%;
-    min-height: 480px;  /* perdoret kur ja ke caktuar psh width: 100%; dhe permes ketij rreshti min-height: 480px; nuk lejon qe height te jete me e vogel se 480px, por lejon te jete me e madhe. */
+    min-height: 480px;
     display: none;
     align-items: center;
-    padding: 60px 100px;
+    justify-content: center;
+    gap: 80px;
+    padding: 60px 80px;
     color: white;
 }
 
@@ -21,6 +22,20 @@
     display: flex;
 }
 
+/* GRADIENTET E TRE SLIDERAVE */
+.slide-one{
+    background: linear-gradient(110deg, #111a33 0%, #1b3470 65%, #8b245f 100%);
+}
+
+.slide-two{
+    background: linear-gradient(110deg, #111a33 0%, #8b245f 55%, #ed174c 100%);
+}
+
+.slide-three{
+    background: linear-gradient(110deg, #17152d 0%, #b10d3f 65%, #203f8d 100%);
+}
+
+/* PERMBAJTJA E SLIDERI */
 .slide-content{
     max-width: 600px;
 }
@@ -29,7 +44,7 @@
     display: inline-block;
     padding: 10px 16px;
     margin-bottom: 20px;
-    background-color: #2563eb;
+    background-color: #ed174c;
     border-radius: 25px;
     font-size: 13px;
     letter-spacing: 1px;
@@ -55,7 +70,7 @@
 .Button-MeShume{
     display: inline-block;
     padding: 14px 28px;
-    background-color: #2563eb;
+    background-color: #ed174c;
     color: white;
     text-decoration: none;
     border-radius: 8px;
@@ -63,10 +78,53 @@
 }
 
 .Button-MeShume:hover{
-    background-color: #1d4ed8;
-    transform: translateY(-2px);  /* perdoret per ta levizur nje element ne drejtimin vertikal Y (ku -2px e leviz lart, ndersa 2px e leviz poshte - dmth e kunderta). */
+    background-color: #c9103d;
+    transform: translateY(-2px);
 }
 
+/* BOX-I I PRODUKTIT BRENDA SLIDER-IT */
+.slide-product-box{
+    width: 240px;
+    height: 240px;
+    margin-right: 0;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    background-color: rgba(255, 255, 255, 0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.slide-icon{
+    font-size: 75px;
+}
+
+.slide-image-link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-image-link img{
+    width: 170px;
+    height: 170px;
+    object-fit: contain;
+}
+
+.slide-product-box span{
+    background-color: #ed174c;
+    color: white;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* SHIGJETAT */
 .slider-arrow{
     position: absolute;
     top: 50%;
@@ -75,22 +133,22 @@
     height: 45px;
     border: none;
     border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.2); /* rgba cakton 4 ngjyra (red, green, blue, alpha-transparenca). */
+    background-color: rgba(255, 255, 255, 0.2);
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 2;
 }
-
 
 .slider-arrow img{
     width: 20px;
     height: 20px;
-    object-fit: contain;   /* perdoret per te pershtatur foton brenda nje hapesire pa e deformuar ate */
+    object-fit: contain;
 }
 
 .slider-arrow:hover{
-    background-color: rgb(255, 255, 255, 0.4);
+    background-color: rgba(255, 255, 255, 0.4);
 }
 
 .prev{
@@ -101,6 +159,7 @@
     right: 25px;
 }
 
+/* PIKAT E SLIDER-IT */
 .slider-dots{
     position: absolute;
     bottom: 25px;
@@ -110,6 +169,7 @@
     width: 74px;
     display: flex;
     gap: 10px;
+    z-index: 2;
 }
 
 .dot{
@@ -163,10 +223,10 @@
     text-align: center;
     text-decoration: none;
     color: #172033;
-    transform: 0.3s;
+    transition: 0.3s;
 }
 
-.BoxKAtegorise:hover{
+.BoxKategorise:hover{
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
     border-color: #2563eb;
@@ -239,7 +299,7 @@
 
 .product-card{
     background-color: #ffffff;
-    border: 1px splid #e5e7eb;
+    border: 1px solid #e5e7eb;
     border-radius: 15px;
     overflow: hidden;
     transition: 0.3s;
