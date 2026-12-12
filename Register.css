@@ -1,7 +1,7 @@
 .regjister-faqe{
     display: flex;
     background-color: #f3f5f9;
-    padding: 60px 20px;
+    padding: 32px 10px;
     justify-content: center;
     align-items: center;
 }
@@ -11,10 +11,8 @@
     max-width: 460px;
     border-radius: 12px;
     border: 1px solid #e5e7eb;
-    padding: 0px;
-    border-radius: 12px;
     overflow: hidden;
-    box-sizing: border-box;
+   
 }
 .koka-regjister{
     background-color: #101a32;
@@ -25,12 +23,13 @@
 }
 .koka-regjister h1{
     margin: 0 0 8px 0;
-    font-size: 26px;
+    font-size: 28px;
     color: #ffffff;
 }
 .koka-regjister p{
     margin: 0;
     font-size: 14px;
+    line-height: 1.5;
     color: e2e8f0;
 }
 .teksti-posht{
@@ -58,13 +57,12 @@
     font-size: 14px;
 }
 .forma-regjister{
-    padding: 32px 28px 36px 28px;
+    padding: 32px 28px ;
 }
 .fusha{
     margin-bottom: 18px;
 }
-.fusha input,
-.fusha select{
+.fusha input{
     width: 100%;
     padding: 12px 14px;
     border: 1px solid #d1d5db;
