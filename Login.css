@@ -1,6 +1,6 @@
 .login-faqe{
     background-color: #f3f5f9;
-    padding: 60px 20px;
+    padding: 32px 10px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -14,7 +14,7 @@
     border: 1px solid #e5e7eb;
 }
 .koka-kartes{
-    background-color: #101a32;
+    background: linear-gradient(120deg, #102b50, #1766a5, #b52b3a);
     color: #ffffff;
     text-align: center;
     padding: 32px 24px;
