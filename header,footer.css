@@ -70,6 +70,7 @@ body{
 }
 
 .cart-button{
+    position: relative;
     cursor: pointer;
 }
 
@@ -79,6 +80,22 @@ body{
     object-fit: contain;   /* perdoret per te pershtatur foton brenda nje hapesire pa e deformuar ate */
 }
 
+#numriShportes{
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #ed174c;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    min-width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 2px 5px;
+}
 /* ---------------------------------------------------------------------------- */
 /* FOOTER */
 .footer{

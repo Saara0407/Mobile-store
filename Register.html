@@ -5,6 +5,7 @@
     <link rel="stylesheet" href="Register.css">
     <link rel="stylesheet" href="header,footer.css">
     <script src="Register.js"></script>
+    <script src="Shporta.js"></script>
 </head>
     <header class="header-container">
 
@@ -21,8 +22,9 @@
             <a href="Register.html" class="active">Register</a>
         </nav>
 
-        <div class="cart-button">
+        <div class="cart-button" id="hapShporten">
             <img src="foto/shopping-cart.png" alt="">
+            <span id="numriShportes">0</span>
         </div>
     </header>
 
@@ -151,5 +153,21 @@
             © 2026 Mobile Store. Te gjitha te drejtat e rezervuara.
         </div>
      </footer>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- SHPORTA -->
+     <div class="mbulesa-shportes" id="mbulesaShportes">
+        <div class="shporta-modal">
+            <div class="shporta-header">
+                <h2>Shporta ime</h2>
+                <button id="mbyllShporten">x</button>
+            </div>
+
+            <div class="listaShportes" id="listaShportes"></div>
+
+            <div class="shporta-footer">
+                <h3>Totali: <span id="cmimiTotal">0$</span></h3>
+            </div>
+        </div>
+     </div>
 </body>
 </html>
