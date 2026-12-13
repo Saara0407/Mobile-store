@@ -54,6 +54,7 @@ body{
     background-color: #1d4ed8;
     color: white;
     border-radius: 8px;
+    padding: 5px;
 }
 
 .nav-links a.active{

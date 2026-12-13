@@ -1,6 +1,7 @@
 .about-page{
     background-color: #f8fafc;
     padding: 0 48px 145px;
+    margin-top: 80px;
 }
 .about-container{
     display: grid;
@@ -15,8 +16,7 @@ background-color: white;
 border: 1px solid #e2e8f0;
 border-radius: 20px;
 padding: 40px 42px;
-box-shadow: 0 3px 10px;
-rgba(0,0,0,0.05);
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
 }
 .about-badge{
     display: inline-block;
@@ -84,24 +84,24 @@ rgba(0,0,0,0.05);
     margin-bottom: 24px;
 }
 .form-group{
-    font-display: flex;
+    display: flex;
     flex-direction: column;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
+    gap: 5px;
 }
 .form-group label{
     color: #111827;
     font-size: 14px;
     font-weight: bold;
-    margin-bottom: 9px;
 }
 .form-group input,
-.form-group selection,
+.form-group select,
 .form-group textarea{
     width: 100%;
     padding: 12px 15px;
     border: 1px solid #dbe1e8;
     border-radius: 11px;
-    font-size: 14x;
+    font-size: 14px;
     font-family: inherit;
     outline: none;
     transition: 0.3s;
@@ -132,7 +132,7 @@ rgba(0,0,0,0.05);
     cursor: pointer;
     transition: 0.3s;
 }
-.send-button: hover{
+.send-button:hover{
     background-color:#be123c
 }
 #formMessage{
