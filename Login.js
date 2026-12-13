@@ -1,5 +1,5 @@
 function shfaqFshehPassword(){
-    var input = document.getElementById("password");
+    const input = document.getElementById("password");
     if(input.type === "password"){
          input.type = "text";
     }else {
