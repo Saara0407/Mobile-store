@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile-Store/About Us</title>
+    <link rel="stylesheet" href="AboutUs.css">
+    <link rel="stylesheet" href="header,footer.css">
+</head>
+<body>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- HEADER/NAIGIMI -->
+    <header class="header-container">
+
+        <div class="logo">
+            <img src="foto/Mobile Store logo.png" alt="">
+            <h2>Mobile Store</h2>
+        </div>
+
+        <nav class="nav-links">
+            <a href="Home.html" class="active">Home</a>
+            <a href="Shop.html">Shop</a>
+            <a href="AboutUs.html">About us</a>
+            <a href="Login.html">Log in</a>
+            <a href="Register.html">Register</a>
+        </nav>
+
+        <div class="cart-button">
+            <img src="foto/shopping-cart.png" alt="">
+        </div>
+    </header>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- PJESA KRYESORE -->
+    <main class="about-page">
+        <section class="about-container">
+            <!-- PJESA E MAJTE E FAQES -->
+             <div class="about-info">
+                <span class="abbout-badge">KUSH JEMI NE</span>
+                <h1>Mobile Store</h1>
+                <p>
+                    Qe nga viti 2018, <b>Mobile Store</b> eshte destinacioni kryesor per paisje elektronike origjinale. 
+                    Ne ofrojme telefonat me te fundit, llaptop profesional, kompjuter gaming, degjuese dhe ore inteligjente 
+                    me garanci te plote 2-vjeçare.
+                </p>
+
+                <p>
+                    Misioni yne eshte te sjellim teknologjine me te avancuar me çmime me konkurruese ne treg dhe mbeshtetje
+                    24/7 per klientet tane.
+                </p>
+
+                <!-- STATISTIKAT -->
+                 <div class="about-stats">
+                    <div class="stat-box">
+                        <h2>15K+</h2>
+                        <p>Klient te kenaqur</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2>100%</h2>
+                        <p>Produkte origjinale</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2>24h</h2>
+                        <p>Dergesa Ekspres</p>
+                    </div>
+                 </div>
+
+                 <!-- KONTAKTET -->
+                  <div class="about-contant">
+                    <p>
+                        <span class="contant-icon">📍</span>
+                        <b>Adresa:</b> Bulevardi Bill Clinton, Nr.45, Prishtine
+                    </p>
+
+                    <p>
+                        <span class="contant-icon">✉️</span>
+                        <b>Email:</b> mobilestore-info@gmail.com
+                    </p>
+
+                    <p>
+                        <span class="contant-icon">📞</span>
+                        <b>Adresa:</b> +383 44 123 456
+                    </p>
+                  </div>
+             </div>
+
+            <!-- PJESA E DJATHTE -->
+             <div class="about-form-container">
+                <h2>Na dergoni mesazh</h2>
+                <p class="form-description">
+                    Keni pyetje rreth ndonje modeli apo porosie?
+                    Plotesoni formularin me poshte.
+                </p>
+
+                <form id="contantForm">
+                    <div class="form-group">
+                        <label for="emri">Emri dhe Mbiemri</label>
+                        <input type="text" id="emri" placeholder="Shkruani emrin tuaj..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="emri" placeholder="emri@gmail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tema">tema e kerkeses</label>
+                        <select id="tema" required>
+                            <option value="produkt">Informacione per produkte</option>
+                            <option value="porosi">Pyetje rreth porosise</option>
+                            <option value="garanci">Garancia dhe servisi</option>
+                            <option value="tjeter">Tjeter</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mesazhi">Mesazhi juaj</label>
+                        <textarea id="mesazhi" placeholder="Si mund t'ju ndihmojme?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-button">
+                        Dergo Mesazhin
+                    </button>
+
+                    <p id="formMessage"></p>
+                </form>
+             </div>
+        </section>
+    </main>
+<!-- ----------------------------------------------------------------------------------------------------------------------------------------- -->
+    <!-- FOOTER -->
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <a href="Home.html" class="footer-logo">
+                    <img src="foto/Mobile Store logo.png" alt="">
+                    <h2>Mobile Store</h2>
+                </a>
+
+                <p>Dyqani juaj i besuar per cdo paisje teknologjike si: telefona, Llaptop, Ore inteligjente, Degjuese, dhe paisje te tjera.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Navigim i shpejte</h3>         
+                <a href="Home.html">Home</a>
+                <a href="Shop.html">Shop</a>
+                <a href="AboutUs.html">About Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Llogaria ime</h3>
+                <a href="Login.html">Log in</a>
+                <a href="Register.html">Register</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Mobile Store. Te gjitha te drejtat e rezervuara.
+        </div>
+     </footer>
+
+     <script src="AboutUs.js"></script>
+
+</body>
+</html>
