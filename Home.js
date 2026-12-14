@@ -54,7 +54,7 @@ if(butoniNext){
 }
 
 //Butoni prev
-let butoniPrev = document.querySelector(".slide-arrow.prev");
+let butoniPrev = document.querySelector(".slider-arrow.prev");
 
 if(butoniPrev){
     butoniPrev.addEventListener("click", function(){
